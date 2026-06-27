@@ -6,7 +6,7 @@ on:
   pull_request:
     branches: [master]
   schedule:
-    - cron: '0 6 * * *'  # Nightly at 6am UTC
+    - cron: '0 6 * * 1'  # Nightly at 6am UTC
   workflow_dispatch:
 
 permissions:
